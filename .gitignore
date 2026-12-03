@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+.ipynb_checkpoints/
+.pytest_cache/
+
+data/
+artifacts/stage1.pt
+artifacts/stage2.pt
+artifacts/best.pt
+artifacts/best_checkpoint.pt
