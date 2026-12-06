@@ -7,6 +7,8 @@ into an explained, confidence-gated diagnosis with non-prescriptive management a
 
 **Test accuracy: 96.72%** (10,704 held-out images, flip TTA) · **macro-F1 0.959**.
 
+**Live demo:** [plantdiseaseclassifier01.streamlit.app](https://plantdiseaseclassifier01.streamlit.app)
+
 ![Confusion matrix on the test set](assets/confusion_matrix.png)
 
 ## Results
@@ -232,7 +234,8 @@ python scripts/run_expert.py --image leaf.jpg --crop Tomato
 python scripts/run_expert.py --crop Potato --list-symptoms
 ```
 
-And the demo runs locally:
+And the demo runs locally (the hosted version is at
+[plantdiseaseclassifier01.streamlit.app](https://plantdiseaseclassifier01.streamlit.app)):
 
 ```bash
 streamlit run app/streamlit_app.py
