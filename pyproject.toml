@@ -25,6 +25,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ipykernel>=6"]
+app = ["streamlit>=1.40"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
