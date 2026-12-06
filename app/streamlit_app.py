@@ -16,7 +16,13 @@ The CNN was trained on lab photographs. The banner in the sidebar is deliberate.
 
 from __future__ import annotations
 
+import sys
 from collections import defaultdict
+from pathlib import Path
+
+# Streamlit Community Cloud runs this file directly without installing the
+# project, so put the src-layout package on the import path explicitly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 import pandas as pd
 import streamlit as st
@@ -35,7 +41,6 @@ from plant_disease.expert import (
     symptoms_for_host,
 )
 from plant_disease.inference import load_model, predict_image
-from plant_disease.model import build_model  # noqa: F401  (keeps torch import explicit)
 
 st.set_page_config(page_title="Plant disease expert", page_icon="🌿", layout="wide")
 
