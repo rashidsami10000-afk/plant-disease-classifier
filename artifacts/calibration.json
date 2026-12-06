@@ -1,0 +1,17 @@
+{
+  "temperature": 0.8918,
+  "fitted_on": "validation split (published train portion, cross-split leaks removed)",
+  "samples": 3000,
+  "before": {
+    "nll": 0.088,
+    "accuracy": 0.9713,
+    "ece": 0.0086
+  },
+  "after": {
+    "nll": 0.0869,
+    "accuracy": 0.9713,
+    "ece": 0.0049
+  },
+  "arch": "mobilenet_v3_small",
+  "image_size": 160
+}
