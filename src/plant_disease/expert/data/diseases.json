@@ -1,0 +1,2486 @@
+[
+  {
+    "class_name": "Apple___Apple_scab",
+    "host": "Apple",
+    "condition": "Apple scab",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Venturia inaequalis"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "velvety_spots",
+        "weight": 0.9
+      },
+      {
+        "id": "olive_green_sporulation",
+        "weight": 0.7
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.4
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.4
+      },
+      {
+        "id": "fruit_spots",
+        "weight": 0.5
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        10,
+        24
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Apple___Black_rot",
+        "distinguishing": "Black rot leaf spots are brown with defined margins and often show concentric rings; scab lesions are dull olive and velvety."
+      },
+      {
+        "class_name": "Apple___Cedar_apple_rust",
+        "distinguishing": "Cedar apple rust produces bright orange pustules, while scab stays olive-brown and velvety."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Rake and destroy fallen leaves to reduce overwintering inoculum.",
+        "Prune to open the canopy and improve air movement.",
+        "Avoid overhead irrigation that keeps leaves wet."
+      ],
+      "biological": [
+        "Bacillus subtilis and Trichoderma products can suppress early-season scab."
+      ],
+      "chemical": [
+        "captan",
+        "myclobutanil",
+        "mancozeb"
+      ],
+      "prevention": [
+        "Plant scab-resistant cultivars where available.",
+        "Apply protectant sprays from bud break according to the label."
+      ],
+      "monitoring": [
+        "Inspect new leaves and fruit weekly from bud break onward."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - apple diseases",
+        "url": "https://plantvillage.psu.edu/topics/apple/infos"
+      },
+      {
+        "title": "MSU Extension - plant diseases",
+        "url": "https://www.canr.msu.edu/plant_diseases"
+      }
+    ]
+  },
+  {
+    "class_name": "Apple___Black_rot",
+    "host": "Apple",
+    "condition": "Black rot",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Botryosphaeria obtusa"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "brown_lesions",
+        "weight": 0.8
+      },
+      {
+        "id": "purple_lesions",
+        "weight": 0.6
+      },
+      {
+        "id": "fruit_rot",
+        "weight": 0.9
+      },
+      {
+        "id": "mummified_fruit",
+        "weight": 0.8
+      },
+      {
+        "id": "stem_canker",
+        "weight": 0.5
+      }
+    ],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Apple___Apple_scab",
+        "distinguishing": "Scab forms velvety olive spots rather than the brown frog-eye leaf spots and firm black fruit rot of black rot."
+      },
+      {
+        "class_name": "Apple___Cedar_apple_rust",
+        "distinguishing": "Rust lesions are bright orange with pustules; black rot lesions are brown and dry."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove mummified fruit and cankered branches during pruning.",
+        "Destroy dead wood that shelters the fungus."
+      ],
+      "biological": [
+        "Trichoderma-based products can help protect pruning wounds."
+      ],
+      "chemical": [
+        "captan",
+        "thiophanate-methyl"
+      ],
+      "prevention": [
+        "Keep trees vigorous but avoid excessive nitrogen.",
+        "Prune out cankers in dry weather and disinfect tools."
+      ],
+      "monitoring": [
+        "Check fruit and limbs for small brown lesions through the season."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - apple diseases",
+        "url": "https://plantvillage.psu.edu/topics/apple/infos"
+      },
+      {
+        "title": "MSU Extension - plant diseases",
+        "url": "https://www.canr.msu.edu/plant_diseases"
+      }
+    ]
+  },
+  {
+    "class_name": "Apple___Cedar_apple_rust",
+    "host": "Apple",
+    "condition": "Cedar apple rust",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Gymnosporangium juniperi-virginianae"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "orange_pustules",
+        "weight": 0.9
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.5
+      },
+      {
+        "id": "fruit_spots",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        15,
+        25
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Apple___Apple_scab",
+        "distinguishing": "Scab is olive and velvety; cedar apple rust shows raised bright orange pustules."
+      },
+      {
+        "class_name": "Apple___Black_rot",
+        "distinguishing": "Black rot lesions are brown and dry, not orange and powdery."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove nearby juniper and red cedar hosts where practical.",
+        "Improve airflow around the canopy."
+      ],
+      "biological": [
+        "No specific biological control is widely recommended."
+      ],
+      "chemical": [
+        "myclobutanil",
+        "mancozeb"
+      ],
+      "prevention": [
+        "Choose rust-resistant apple cultivars.",
+        "Protect new growth during wet spring weather per label."
+      ],
+      "monitoring": [
+        "Watch for orange spots on leaves and fruit after rainy spring periods."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - apple diseases",
+        "url": "https://plantvillage.psu.edu/topics/apple/infos"
+      },
+      {
+        "title": "MSU Extension - plant diseases",
+        "url": "https://www.canr.msu.edu/plant_diseases"
+      }
+    ]
+  },
+  {
+    "class_name": "Apple___healthy",
+    "host": "Apple",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        15,
+        28
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Maintain good airflow and balanced nutrition."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Continue routine pruning and orchard sanitation."
+      ],
+      "monitoring": [
+        "Keep scouting leaves and fruit for early symptoms."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - apple diseases",
+        "url": "https://plantvillage.psu.edu/topics/apple/infos"
+      },
+      {
+        "title": "MSU Extension - plant diseases",
+        "url": "https://www.canr.msu.edu/plant_diseases"
+      }
+    ]
+  },
+  {
+    "class_name": "Blueberry___healthy",
+    "host": "Blueberry",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        15,
+        26
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Maintain acidic, well-drained soil and good airflow."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Use clean planting stock and avoid overhead irrigation."
+      ],
+      "monitoring": [
+        "Scout leaves and fruit for spots or discoloration."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - blueberry diseases",
+        "url": "https://plantvillage.psu.edu/topics/blueberry/infos"
+      },
+      {
+        "title": "Clemson HGIC - home and garden information",
+        "url": "https://hgic.clemson.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Cherry_(including_sour)___Powdery_mildew",
+    "host": "Cherry",
+    "condition": "Powdery mildew",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Podosphaera clandestina"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "powdery_coating",
+        "weight": 0.9
+      },
+      {
+        "id": "leaf_curl",
+        "weight": 0.5
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.3
+      }
+    ],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        18,
+        26
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Cherry_(including_sour)___healthy",
+        "distinguishing": "Healthy cherry leaves are smooth and green with no white powdery growth."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Prune to improve light penetration and airflow.",
+        "Avoid excessive nitrogen that produces soft growth."
+      ],
+      "biological": [
+        "Bacillus subtilis and potassium bicarbonate can reduce powdery mildew."
+      ],
+      "chemical": [
+        "sulfur",
+        "potassium bicarbonate",
+        "myclobutanil"
+      ],
+      "prevention": [
+        "Plant less susceptible cultivars where possible.",
+        "Apply protectant sprays to new growth per label."
+      ],
+      "monitoring": [
+        "Inspect shoot tips and young leaves for white patches."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - cherry including sour diseases",
+        "url": "https://plantvillage.psu.edu/topics/cherry-including-sour/infos"
+      },
+      {
+        "title": "MSU Extension - plant diseases",
+        "url": "https://www.canr.msu.edu/plant_diseases"
+      }
+    ]
+  },
+  {
+    "class_name": "Cherry_(including_sour)___healthy",
+    "host": "Cherry",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        15,
+        26
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Maintain open canopy and balanced fertility."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Prune in dry weather and disinfect tools."
+      ],
+      "monitoring": [
+        "Check leaves and fruit for spots or powdery growth."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - cherry including sour diseases",
+        "url": "https://plantvillage.psu.edu/topics/cherry-including-sour/infos"
+      },
+      {
+        "title": "MSU Extension - plant diseases",
+        "url": "https://www.canr.msu.edu/plant_diseases"
+      }
+    ]
+  },
+  {
+    "class_name": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "host": "Corn",
+    "condition": "Gray leaf spot",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Cercospora zeae-maydis"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "gray_lesions",
+        "weight": 0.9
+      },
+      {
+        "id": "angular_lesions",
+        "weight": 0.7
+      },
+      {
+        "id": "brown_lesions",
+        "weight": 0.5
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.3
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        22,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Corn_(maize)___Northern_Leaf_Blight",
+        "distinguishing": "Northern leaf blight lesions are long and cigar-shaped, not rectangular and bounded by veins."
+      },
+      {
+        "class_name": "Corn_(maize)___Common_rust_",
+        "distinguishing": "Common rust produces raised cinnamon-brown pustules; gray leaf spot produces flat gray-tan lesions."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Rotate with non-host crops and bury or remove residue.",
+        "Improve air movement by avoiding overly dense stands."
+      ],
+      "biological": [
+        "No biological control is widely relied on for this disease."
+      ],
+      "chemical": [
+        "azoxystrobin",
+        "propiconazole"
+      ],
+      "prevention": [
+        "Plant resistant hybrids and use clean seed.",
+        "Scout lower leaves before tasselling to time protection per label."
+      ],
+      "monitoring": [
+        "Check lower leaves for rectangular lesions after humid periods."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - corn maize diseases",
+        "url": "https://plantvillage.psu.edu/topics/corn-maize/infos"
+      },
+      {
+        "title": "Crop Protection Network - corn and soybean diseases",
+        "url": "https://cropprotectionnetwork.org/"
+      }
+    ]
+  },
+  {
+    "class_name": "Corn_(maize)___Common_rust_",
+    "host": "Corn",
+    "condition": "Common rust",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Puccinia sorghi"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "rusty_pustules",
+        "weight": 0.95
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.4
+      },
+      {
+        "id": "brown_lesions",
+        "weight": 0.3
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        16,
+        24
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "distinguishing": "Gray leaf spot lesions are flat and rectangular, without raised rust pustules."
+      },
+      {
+        "class_name": "Corn_(maize)___Northern_Leaf_Blight",
+        "distinguishing": "Northern leaf blight produces large tan lesions rather than scattered pustules."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Plant early where rust pressure is high.",
+        "Remove volunteer corn that can carry inoculum."
+      ],
+      "biological": [
+        "No practical biological control is widely used."
+      ],
+      "chemical": [
+        "azoxystrobin",
+        "pyraclostrobin"
+      ],
+      "prevention": [
+        "Choose rust-resistant hybrids.",
+        "Treat according to local thresholds and the product label."
+      ],
+      "monitoring": [
+        "Inspect leaves for cinnamon-brown pustules, especially on younger plants."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - corn maize diseases",
+        "url": "https://plantvillage.psu.edu/topics/corn-maize/infos"
+      },
+      {
+        "title": "Crop Protection Network - corn and soybean diseases",
+        "url": "https://cropprotectionnetwork.org/"
+      }
+    ]
+  },
+  {
+    "class_name": "Corn_(maize)___Northern_Leaf_Blight",
+    "host": "Corn",
+    "condition": "Northern leaf blight",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Exserohilum turcicum"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "large_necrotic_lesions",
+        "weight": 0.9
+      },
+      {
+        "id": "gray_green_lesions",
+        "weight": 0.7
+      },
+      {
+        "id": "tan_lesions",
+        "weight": 0.6
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        18,
+        27
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "distinguishing": "Gray leaf spot lesions are narrower and rectangular; northern leaf blight lesions are long cigar shapes."
+      },
+      {
+        "class_name": "Corn_(maize)___Common_rust_",
+        "distinguishing": "Rust forms raised pustules, not large spreading tan lesions."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Rotate crops and manage residue to reduce overwintering inoculum.",
+        "Avoid excessive plant density."
+      ],
+      "biological": [
+        "No biological control is widely relied on."
+      ],
+      "chemical": [
+        "azoxystrobin",
+        "propiconazole"
+      ],
+      "prevention": [
+        "Plant resistant hybrids with appropriate resistance genes.",
+        "Scout before tasselling and treat per label if disease is advancing."
+      ],
+      "monitoring": [
+        "Watch for long cigar-shaped lesions starting on lower leaves."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - corn maize diseases",
+        "url": "https://plantvillage.psu.edu/topics/corn-maize/infos"
+      },
+      {
+        "title": "Crop Protection Network - corn and soybean diseases",
+        "url": "https://cropprotectionnetwork.org/"
+      }
+    ]
+  },
+  {
+    "class_name": "Corn_(maize)___healthy",
+    "host": "Corn",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        18,
+        30
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Rotate crops and maintain balanced fertility."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Use clean seed and residue management."
+      ],
+      "monitoring": [
+        "Scout leaves for lesions or pustules through the season."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - corn maize diseases",
+        "url": "https://plantvillage.psu.edu/topics/corn-maize/infos"
+      },
+      {
+        "title": "Crop Protection Network - corn and soybean diseases",
+        "url": "https://cropprotectionnetwork.org/"
+      }
+    ]
+  },
+  {
+    "class_name": "Grape___Black_rot",
+    "host": "Grape",
+    "condition": "Black rot",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Guignardia bidwellii"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "tan_lesions",
+        "weight": 0.8
+      },
+      {
+        "id": "brown_lesions",
+        "weight": 0.6
+      },
+      {
+        "id": "fruit_rot",
+        "weight": 0.9
+      },
+      {
+        "id": "mummified_fruit",
+        "weight": 0.9
+      },
+      {
+        "id": "necrotic_spots",
+        "weight": 0.5
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Grape___Esca_(Black_Measles)",
+        "distinguishing": "Esca causes interveinal tiger-stripe yellowing and wood streaking; black rot forms tan leaf spots and black mummified berries."
+      },
+      {
+        "class_name": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+        "distinguishing": "Isariopsis leaf blight causes irregular brown lesions without the black fruit mummies of black rot."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove mummified berries and infected canes during pruning.",
+        "Keep the canopy open and avoid overhead irrigation."
+      ],
+      "biological": [
+        "Bacillus subtilis products can help protect foliage."
+      ],
+      "chemical": [
+        "mancozeb",
+        "myclobutanil",
+        "captan"
+      ],
+      "prevention": [
+        "Remove wild grapes near the vineyard.",
+        "Start protection early and follow the label."
+      ],
+      "monitoring": [
+        "Check leaves and clusters from bloom through veraison."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - grape diseases",
+        "url": "https://plantvillage.psu.edu/topics/grape/infos"
+      },
+      {
+        "title": "UC IPM - integrated pest management guidelines",
+        "url": "https://ipm.ucanr.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Grape___Esca_(Black_Measles)",
+    "host": "Grape",
+    "condition": "Esca (black measles)",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Phaeomoniella chlamydospora and related wood fungi"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "interveinal_chlorosis",
+        "weight": 0.8
+      },
+      {
+        "id": "large_necrotic_lesions",
+        "weight": 0.7
+      },
+      {
+        "id": "dark_brown_streaks",
+        "weight": 0.6
+      },
+      {
+        "id": "dieback",
+        "weight": 0.6
+      },
+      {
+        "id": "fruit_spots",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Grape___Black_rot",
+        "distinguishing": "Black rot produces discrete tan leaf spots and black mummies; esca shows interveinal yellowing and wood streaking."
+      },
+      {
+        "class_name": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+        "distinguishing": "Isariopsis lesions are brown and irregular but the wood is not streaked."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Prune out and remove affected wood; avoid large pruning wounds.",
+        "Delay pruning until dry weather where possible."
+      ],
+      "biological": [
+        "Trichoderma products applied to pruning wounds may help protect them."
+      ],
+      "chemical": [],
+      "prevention": [
+        "Use clean propagation material and disinfect tools.",
+        "Remove severely affected vines."
+      ],
+      "monitoring": [
+        "Note tiger-stripe leaves and declining vines, especially after wet years."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - grape diseases",
+        "url": "https://plantvillage.psu.edu/topics/grape/infos"
+      },
+      {
+        "title": "UC IPM - integrated pest management guidelines",
+        "url": "https://ipm.ucanr.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "host": "Grape",
+    "condition": "Isariopsis leaf spot",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Pseudocercospora vitis"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "brown_lesions",
+        "weight": 0.8
+      },
+      {
+        "id": "necrotic_spots",
+        "weight": 0.6
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.6
+      },
+      {
+        "id": "angular_lesions",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Grape___Black_rot",
+        "distinguishing": "Black rot adds black mummified berries and tan spots with dark borders; Isariopsis stays a foliar blight."
+      },
+      {
+        "class_name": "Grape___Esca_(Black_Measles)",
+        "distinguishing": "Esca shows wood streaking and interveinal yellowing, not just brown leaf lesions."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove fallen leaves and improve canopy airflow.",
+        "Avoid overhead irrigation."
+      ],
+      "biological": [
+        "Bacillus subtilis and copper-based products can help protect foliage."
+      ],
+      "chemical": [
+        "mancozeb",
+        "copper hydroxide"
+      ],
+      "prevention": [
+        "Train vines for good light penetration.",
+        "Protect new growth during warm, wet weather per label."
+      ],
+      "monitoring": [
+        "Inspect older leaves for brown lesions late in the season."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - grape diseases",
+        "url": "https://plantvillage.psu.edu/topics/grape/infos"
+      },
+      {
+        "title": "UC IPM - integrated pest management guidelines",
+        "url": "https://ipm.ucanr.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Grape___healthy",
+    "host": "Grape",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        18,
+        30
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Maintain canopy management and balanced nutrition."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Prune in dry weather and remove debris."
+      ],
+      "monitoring": [
+        "Scout leaves and clusters for spots or mummies."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - grape diseases",
+        "url": "https://plantvillage.psu.edu/topics/grape/infos"
+      },
+      {
+        "title": "UC IPM - integrated pest management guidelines",
+        "url": "https://ipm.ucanr.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Orange___Haunglongbing_(Citrus_greening)",
+    "host": "Orange",
+    "condition": "Huanglongbing (citrus greening)",
+    "pathogen": {
+      "type": "bacterium",
+      "agent": "Candidatus Liberibacter asiaticus"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "interveinal_chlorosis",
+        "weight": 0.7
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.6
+      },
+      {
+        "id": "leathery_fruit",
+        "weight": 0.7
+      },
+      {
+        "id": "stunting",
+        "weight": 0.5
+      },
+      {
+        "id": "dieback",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        20,
+        32
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Remove and destroy confirmed infected trees.",
+        "Use certified disease-free nursery stock."
+      ],
+      "biological": [
+        "No curative biological treatment is available."
+      ],
+      "chemical": [
+        "imidacloprid"
+      ],
+      "prevention": [
+        "Manage the Asian citrus psyllid vector with integrated pest management.",
+        "Inspect new trees carefully before planting."
+      ],
+      "monitoring": [
+        "Watch for blotchy mottle, yellow shoots and lopsided fruit.",
+        "Monitor psyllid populations with sticky traps and shoot inspection."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - orange diseases",
+        "url": "https://plantvillage.psu.edu/topics/orange/infos"
+      },
+      {
+        "title": "UC IPM - integrated pest management guidelines",
+        "url": "https://ipm.ucanr.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Peach___Bacterial_spot",
+    "host": "Peach",
+    "condition": "Bacterial spot",
+    "pathogen": {
+      "type": "bacterium",
+      "agent": "Xanthomonas arboricola pv. pruni"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "angular_lesions",
+        "weight": 0.9
+      },
+      {
+        "id": "shot_holes",
+        "weight": 0.8
+      },
+      {
+        "id": "purple_lesions",
+        "weight": 0.6
+      },
+      {
+        "id": "fruit_spots",
+        "weight": 0.6
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Peach___healthy",
+        "distinguishing": "Healthy peach leaves lack angular purple lesions, shot holes and fruit pitting."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Prune to improve airflow and avoid overhead irrigation.",
+        "Remove heavily affected shoots."
+      ],
+      "biological": [
+        "No reliable biological control is widely recommended."
+      ],
+      "chemical": [
+        "copper hydroxide",
+        "oxytetracycline"
+      ],
+      "prevention": [
+        "Plant resistant cultivars where available.",
+        "Avoid working in wet orchards to limit spread."
+      ],
+      "monitoring": [
+        "Inspect leaves and fruit after windy, wet spring weather."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - peach diseases",
+        "url": "https://plantvillage.psu.edu/topics/peach/infos"
+      },
+      {
+        "title": "Clemson HGIC - home and garden information",
+        "url": "https://hgic.clemson.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Peach___healthy",
+    "host": "Peach",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        15,
+        30
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Maintain open canopy and balanced nutrition."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Use clean stock and disinfect pruning tools."
+      ],
+      "monitoring": [
+        "Check leaves and fruit for spots or shot holes."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - peach diseases",
+        "url": "https://plantvillage.psu.edu/topics/peach/infos"
+      },
+      {
+        "title": "Clemson HGIC - home and garden information",
+        "url": "https://hgic.clemson.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Pepper,_bell___Bacterial_spot",
+    "host": "Bell pepper",
+    "condition": "Bacterial spot",
+    "pathogen": {
+      "type": "bacterium",
+      "agent": "Xanthomonas euvesicatoria"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "water_soaked_lesions",
+        "weight": 0.9
+      },
+      {
+        "id": "yellow_halo",
+        "weight": 0.7
+      },
+      {
+        "id": "necrotic_spots",
+        "weight": 0.6
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.5
+      },
+      {
+        "id": "fruit_spots",
+        "weight": 0.6
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        24,
+        32
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Pepper,_bell___healthy",
+        "distinguishing": "Healthy pepper leaves have no water-soaked spots, yellow halos or scabby fruit."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove infected debris and avoid overhead watering.",
+        "Rotate away from peppers and tomatoes for at least two years."
+      ],
+      "biological": [
+        "Copper-based products can suppress spread when used early."
+      ],
+      "chemical": [
+        "copper hydroxide",
+        "copper octanoate"
+      ],
+      "prevention": [
+        "Use certified clean seed and transplants.",
+        "Avoid handling plants when foliage is wet."
+      ],
+      "monitoring": [
+        "Scout for small water-soaked spots after warm, rainy weather."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - pepper bell diseases",
+        "url": "https://plantvillage.psu.edu/topics/pepper-bell/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Pepper,_bell___healthy",
+    "host": "Bell pepper",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Space plants for airflow and water at the base."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Rotate crops and use clean transplants."
+      ],
+      "monitoring": [
+        "Check leaves and fruit for spots or wilting."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - pepper bell diseases",
+        "url": "https://plantvillage.psu.edu/topics/pepper-bell/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Potato___Early_blight",
+    "host": "Potato",
+    "condition": "Early blight",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Alternaria solani"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "concentric_rings",
+        "weight": 0.9
+      },
+      {
+        "id": "brown_lesions",
+        "weight": 0.7
+      },
+      {
+        "id": "yellow_halo",
+        "weight": 0.6
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.5
+      },
+      {
+        "id": "stem_lesions",
+        "weight": 0.3
+      }
+    ],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Potato___Late_blight",
+        "distinguishing": "Late blight lesions are water-soaked with white sporulation and spread rapidly; early blight lesions have concentric rings."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Rotate crops and remove infected debris.",
+        "Maintain fertility and avoid plant stress."
+      ],
+      "biological": [
+        "Bacillus subtilis products can help suppress early blight."
+      ],
+      "chemical": [
+        "chlorothalonil",
+        "azoxystrobin",
+        "mancozeb"
+      ],
+      "prevention": [
+        "Use certified seed potatoes and resistant cultivars.",
+        "Protect foliage during warm, humid periods per label."
+      ],
+      "monitoring": [
+        "Watch lower, older leaves for brown target-like spots."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - potato diseases",
+        "url": "https://plantvillage.psu.edu/topics/potato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Potato___Late_blight",
+    "host": "Potato",
+    "condition": "Late blight",
+    "pathogen": {
+      "type": "oomycete",
+      "agent": "Phytophthora infestans"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "water_soaked_lesions",
+        "weight": 0.9
+      },
+      {
+        "id": "white_mold_underside",
+        "weight": 0.8
+      },
+      {
+        "id": "large_necrotic_lesions",
+        "weight": 0.7
+      },
+      {
+        "id": "fruit_rot",
+        "weight": 0.4
+      },
+      {
+        "id": "stem_lesions",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        15,
+        25
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Potato___Early_blight",
+        "distinguishing": "Early blight lesions have concentric rings and dry brown tissue; late blight is water-soaked with white mold."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove and destroy infected plants immediately.",
+        "Avoid overhead irrigation and keep foliage dry."
+      ],
+      "biological": [
+        "No biological control is sufficient once late blight is established."
+      ],
+      "chemical": [
+        "chlorothalonil",
+        "mandipropamid",
+        "cymoxanil"
+      ],
+      "prevention": [
+        "Plant certified seed and resistant cultivars.",
+        "Apply preventive sprays when weather favours the disease, per label."
+      ],
+      "monitoring": [
+        "Check daily during cool, wet weather; act at the first water-soaked lesion."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - potato diseases",
+        "url": "https://plantvillage.psu.edu/topics/potato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Potato___healthy",
+    "host": "Potato",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        15,
+        25
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Rotate crops and maintain even soil moisture."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Use certified seed potatoes."
+      ],
+      "monitoring": [
+        "Scout foliage for spots or water-soaked lesions."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - potato diseases",
+        "url": "https://plantvillage.psu.edu/topics/potato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Raspberry___healthy",
+    "host": "Raspberry",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        15,
+        25
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Maintain good airflow and remove old canes."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Use clean planting stock."
+      ],
+      "monitoring": [
+        "Check canes and leaves for spots or dieback."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - raspberry diseases",
+        "url": "https://plantvillage.psu.edu/topics/raspberry/infos"
+      },
+      {
+        "title": "Clemson HGIC - home and garden information",
+        "url": "https://hgic.clemson.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Soybean___healthy",
+    "host": "Soybean",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        18,
+        30
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Rotate crops and maintain balanced fertility."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Use clean seed and manage residue."
+      ],
+      "monitoring": [
+        "Scout leaves for spots, pustules or yellowing."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - soybean diseases",
+        "url": "https://plantvillage.psu.edu/topics/soybean/infos"
+      },
+      {
+        "title": "Crop Protection Network - corn and soybean diseases",
+        "url": "https://cropprotectionnetwork.org/"
+      }
+    ]
+  },
+  {
+    "class_name": "Squash___Powdery_mildew",
+    "host": "Squash",
+    "condition": "Powdery mildew",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Podosphaera xanthii"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "powdery_coating",
+        "weight": 0.95
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.5
+      },
+      {
+        "id": "leaf_curl",
+        "weight": 0.3
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.3
+      }
+    ],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Space plants for airflow and avoid overhead irrigation.",
+        "Remove heavily affected leaves."
+      ],
+      "biological": [
+        "Bacillus subtilis, potassium bicarbonate and horticultural oil can reduce spread."
+      ],
+      "chemical": [
+        "potassium bicarbonate",
+        "sulfur",
+        "myclobutanil"
+      ],
+      "prevention": [
+        "Plant resistant varieties where available.",
+        "Start protection when the first white patches appear, per label."
+      ],
+      "monitoring": [
+        "Check leaf undersides and shaded leaves for white powdery growth."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - squash diseases",
+        "url": "https://plantvillage.psu.edu/topics/squash/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Strawberry___Leaf_scorch",
+    "host": "Strawberry",
+    "condition": "Leaf scorch",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Diplocarpon earlianum"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "purple_lesions",
+        "weight": 0.9
+      },
+      {
+        "id": "necrotic_spots",
+        "weight": 0.7
+      },
+      {
+        "id": "marginal_scorch",
+        "weight": 0.6
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.5
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        15,
+        25
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Strawberry___healthy",
+        "distinguishing": "Healthy strawberry leaves are green and unblemished; leaf scorch shows purple-brown spots and scorched margins."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove old leaves and renovate beds after harvest.",
+        "Improve airflow and avoid overhead irrigation."
+      ],
+      "biological": [
+        "Bacillus subtilis products can help protect foliage."
+      ],
+      "chemical": [
+        "captan",
+        "myclobutanil"
+      ],
+      "prevention": [
+        "Use clean transplants and resistant cultivars where available.",
+        "Avoid excessive nitrogen."
+      ],
+      "monitoring": [
+        "Inspect leaves for purple spots after wet periods."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - strawberry diseases",
+        "url": "https://plantvillage.psu.edu/topics/strawberry/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Strawberry___healthy",
+    "host": "Strawberry",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        15,
+        25
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Renovate beds and maintain good airflow."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Use certified clean transplants."
+      ],
+      "monitoring": [
+        "Scout leaves and fruit for spots or rot."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - strawberry diseases",
+        "url": "https://plantvillage.psu.edu/topics/strawberry/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Bacterial_spot",
+    "host": "Tomato",
+    "condition": "Bacterial spot",
+    "pathogen": {
+      "type": "bacterium",
+      "agent": "Xanthomonas euvesicatoria"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "water_soaked_lesions",
+        "weight": 0.8
+      },
+      {
+        "id": "yellow_halo",
+        "weight": 0.7
+      },
+      {
+        "id": "necrotic_spots",
+        "weight": 0.6
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.5
+      },
+      {
+        "id": "fruit_spots",
+        "weight": 0.6
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        24,
+        32
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Septoria_leaf_spot",
+        "distinguishing": "Septoria spots have pale gray centers with dark margins; bacterial spot lesions start water-soaked and angular."
+      },
+      {
+        "class_name": "Tomato___Early_blight",
+        "distinguishing": "Early blight lesions show concentric rings; bacterial spot does not."
+      },
+      {
+        "class_name": "Tomato___Leaf_Mold",
+        "distinguishing": "Leaf mold produces olive-green fuzzy growth on the underside, not water-soaked spots with halos."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove infected debris and avoid overhead watering.",
+        "Rotate away from tomatoes and peppers for at least two years."
+      ],
+      "biological": [
+        "Copper-based products can suppress spread when used early."
+      ],
+      "chemical": [
+        "copper hydroxide",
+        "copper octanoate"
+      ],
+      "prevention": [
+        "Use certified clean seed and transplants.",
+        "Avoid working among plants when foliage is wet."
+      ],
+      "monitoring": [
+        "Scout for small water-soaked spots after warm, rainy weather."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Early_blight",
+    "host": "Tomato",
+    "condition": "Early blight",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Alternaria solani"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "concentric_rings",
+        "weight": 0.9
+      },
+      {
+        "id": "brown_lesions",
+        "weight": 0.7
+      },
+      {
+        "id": "yellow_halo",
+        "weight": 0.6
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.5
+      },
+      {
+        "id": "stem_lesions",
+        "weight": 0.4
+      },
+      {
+        "id": "fruit_rot",
+        "weight": 0.3
+      }
+    ],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Late_blight",
+        "distinguishing": "Late blight lesions are water-soaked with white mold and spread fast; early blight has concentric rings."
+      },
+      {
+        "class_name": "Tomato___Septoria_leaf_spot",
+        "distinguishing": "Septoria spots are small with gray centers; early blight lesions are larger with concentric rings."
+      },
+      {
+        "class_name": "Tomato___Target_Spot",
+        "distinguishing": "Target spot lesions also ring, but tend to be darker and more irregular; laboratory confirmation may be needed."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Stake plants and remove lower infected leaves.",
+        "Rotate crops and destroy debris."
+      ],
+      "biological": [
+        "Bacillus subtilis products can help suppress early blight."
+      ],
+      "chemical": [
+        "chlorothalonil",
+        "azoxystrobin",
+        "mancozeb"
+      ],
+      "prevention": [
+        "Use certified seed and resistant cultivars where available.",
+        "Mulch to reduce soil splash."
+      ],
+      "monitoring": [
+        "Watch older, lower leaves for brown target-like spots."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Late_blight",
+    "host": "Tomato",
+    "condition": "Late blight",
+    "pathogen": {
+      "type": "oomycete",
+      "agent": "Phytophthora infestans"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "water_soaked_lesions",
+        "weight": 0.9
+      },
+      {
+        "id": "white_mold_underside",
+        "weight": 0.8
+      },
+      {
+        "id": "large_necrotic_lesions",
+        "weight": 0.8
+      },
+      {
+        "id": "fruit_rot",
+        "weight": 0.5
+      },
+      {
+        "id": "stem_lesions",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        15,
+        25
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Early_blight",
+        "distinguishing": "Early blight lesions are dry with concentric rings; late blight is water-soaked with white sporulation."
+      },
+      {
+        "class_name": "Tomato___Leaf_Mold",
+        "distinguishing": "Leaf mold causes yellow patches with olive mold on the underside but not rapid water-soaked collapse."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove and destroy infected plants immediately.",
+        "Keep foliage dry and improve airflow."
+      ],
+      "biological": [
+        "No biological control is sufficient once late blight is established."
+      ],
+      "chemical": [
+        "chlorothalonil",
+        "mandipropamid"
+      ],
+      "prevention": [
+        "Plant certified transplants and resistant cultivars.",
+        "Apply preventive sprays when weather favours the disease, per label."
+      ],
+      "monitoring": [
+        "Check daily during cool, wet weather; act at the first lesion."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Leaf_Mold",
+    "host": "Tomato",
+    "condition": "Leaf mold",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Passalora fulva"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "chlorosis",
+        "weight": 0.7
+      },
+      {
+        "id": "olive_green_sporulation",
+        "weight": 0.9
+      },
+      {
+        "id": "leaf_curl",
+        "weight": 0.5
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.5
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        20,
+        28
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Late_blight",
+        "distinguishing": "Late blight produces water-soaked lesions and white mold; leaf mold produces olive-green fuzzy growth under yellow patches."
+      },
+      {
+        "class_name": "Tomato___Septoria_leaf_spot",
+        "distinguishing": "Septoria spots have gray centers and dark borders; leaf mold shows diffuse yellow patches."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Increase airflow and reduce humidity in tunnels and greenhouses.",
+        "Remove affected leaves and avoid overhead watering."
+      ],
+      "biological": [
+        "Bacillus subtilis and Trichoderma products can help suppress leaf mold."
+      ],
+      "chemical": [
+        "chlorothalonil",
+        "azoxystrobin"
+      ],
+      "prevention": [
+        "Use resistant cultivars and clean seed.",
+        "Vent greenhouses to keep humidity down."
+      ],
+      "monitoring": [
+        "Check the underside of yellowing leaves for olive-green mold."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Septoria_leaf_spot",
+    "host": "Tomato",
+    "condition": "Septoria leaf spot",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Septoria lycopersici"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "necrotic_spots",
+        "weight": 0.9
+      },
+      {
+        "id": "gray_lesions",
+        "weight": 0.7
+      },
+      {
+        "id": "yellow_halo",
+        "weight": 0.6
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.7
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        20,
+        28
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Early_blight",
+        "distinguishing": "Early blight lesions are larger with concentric rings; Septoria spots are small with pale gray centers."
+      },
+      {
+        "class_name": "Tomato___Bacterial_spot",
+        "distinguishing": "Bacterial spot lesions are water-soaked and angular; Septoria spots have defined gray centers."
+      },
+      {
+        "class_name": "Tomato___Leaf_Mold",
+        "distinguishing": "Leaf mold causes diffuse yellow patches with olive mold, not discrete gray-centered spots."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove infected lower leaves and destroy debris.",
+        "Mulch to prevent soil splash and stake plants."
+      ],
+      "biological": [
+        "Bacillus subtilis products can help protect foliage."
+      ],
+      "chemical": [
+        "chlorothalonil",
+        "mancozeb",
+        "copper hydroxide"
+      ],
+      "prevention": [
+        "Rotate crops for at least two years.",
+        "Use clean seed and transplants."
+      ],
+      "monitoring": [
+        "Inspect lower leaves for small spots after wet weather."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "host": "Tomato",
+    "condition": "Two-spotted spider mite",
+    "pathogen": {
+      "type": "mite",
+      "agent": "Tetranychus urticae"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "stippling",
+        "weight": 0.9
+      },
+      {
+        "id": "webbing",
+        "weight": 0.8
+      },
+      {
+        "id": "bronzing",
+        "weight": 0.7
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.5
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "low",
+      "temperature_c": [
+        25,
+        35
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Target_Spot",
+        "distinguishing": "Target spot forms discrete necrotic lesions; mite damage is fine stippling with webbing and no fungal lesion."
+      },
+      {
+        "class_name": "Tomato___Tomato_mosaic_virus",
+        "distinguishing": "Mosaic virus causes mottled patterns, not pinpoint stippling or webbing."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Keep plants well watered; drought stress favours mites.",
+        "Remove heavily infested leaves and control weeds."
+      ],
+      "biological": [
+        "Predatory mites and insecticidal soap can help."
+      ],
+      "chemical": [
+        "horticultural oil",
+        "insecticidal soap",
+        "bifenazate"
+      ],
+      "prevention": [
+        "Monitor the underside of leaves and avoid broad-spectrum sprays.",
+        "Maintain humidity and reduce dusty conditions."
+      ],
+      "monitoring": [
+        "Look for fine stippling, bronzing and webbing on leaf undersides."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "UC IPM - integrated pest management guidelines",
+        "url": "https://ipm.ucanr.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Target_Spot",
+    "host": "Tomato",
+    "condition": "Target spot",
+    "pathogen": {
+      "type": "fungus",
+      "agent": "Corynespora cassiicola"
+    },
+    "severity": "moderate",
+    "symptoms": [
+      {
+        "id": "brown_lesions",
+        "weight": 0.8
+      },
+      {
+        "id": "concentric_rings",
+        "weight": 0.6
+      },
+      {
+        "id": "yellow_halo",
+        "weight": 0.5
+      },
+      {
+        "id": "fruit_rot",
+        "weight": 0.5
+      },
+      {
+        "id": "defoliation",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "high",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Early_blight",
+        "distinguishing": "Early blight and target spot both ring; target spot lesions are often darker and more irregular, so confirmation may be needed."
+      },
+      {
+        "class_name": "Tomato___Septoria_leaf_spot",
+        "distinguishing": "Septoria spots are small with gray centers, not larger target-like lesions."
+      },
+      {
+        "class_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "distinguishing": "Mite damage is stippling and webbing, not discrete necrotic lesions."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Improve airflow and remove infected debris.",
+        "Avoid overhead irrigation and rotate crops."
+      ],
+      "biological": [
+        "Bacillus subtilis products may help suppress early infection."
+      ],
+      "chemical": [
+        "azoxystrobin",
+        "chlorothalonil"
+      ],
+      "prevention": [
+        "Use clean seed and resistant cultivars where available.",
+        "Scout lower leaves after warm, wet periods."
+      ],
+      "monitoring": [
+        "Check leaves and fruit for dark, ringed lesions."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "host": "Tomato",
+    "condition": "Tomato yellow leaf curl virus",
+    "pathogen": {
+      "type": "virus",
+      "agent": "Tomato yellow leaf curl virus (TYLCV)"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "upward_leaf_roll",
+        "weight": 0.9
+      },
+      {
+        "id": "leaf_curl",
+        "weight": 0.8
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.6
+      },
+      {
+        "id": "stunting",
+        "weight": 0.7
+      },
+      {
+        "id": "vein_clearing",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "low",
+      "temperature_c": [
+        25,
+        35
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Tomato_mosaic_virus",
+        "distinguishing": "Mosaic virus causes mottling and distortion without the strong upward cupping typical of TYLCV."
+      },
+      {
+        "class_name": "Tomato___healthy",
+        "distinguishing": "Healthy plants do not show upward leaf roll, yellowing and stunting."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove and destroy infected plants.",
+        "Use physical barriers and reflective mulches to deter whiteflies."
+      ],
+      "biological": [
+        "Predatory insects and insecticidal soap can help manage whiteflies."
+      ],
+      "chemical": [
+        "imidacloprid",
+        "insecticidal soap"
+      ],
+      "prevention": [
+        "Plant TYLCV-resistant cultivars and use clean transplants.",
+        "Manage whitefly vectors and nearby weed hosts."
+      ],
+      "monitoring": [
+        "Watch for whiteflies and for upward-curling, yellowing shoots."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "UC IPM - integrated pest management guidelines",
+        "url": "https://ipm.ucanr.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___Tomato_mosaic_virus",
+    "host": "Tomato",
+    "condition": "Tomato mosaic virus",
+    "pathogen": {
+      "type": "virus",
+      "agent": "Tomato mosaic virus (ToMV)"
+    },
+    "severity": "high",
+    "symptoms": [
+      {
+        "id": "mosaic_pattern",
+        "weight": 0.9
+      },
+      {
+        "id": "leaf_curl",
+        "weight": 0.5
+      },
+      {
+        "id": "chlorosis",
+        "weight": 0.5
+      },
+      {
+        "id": "stunting",
+        "weight": 0.5
+      },
+      {
+        "id": "vein_clearing",
+        "weight": 0.4
+      }
+    ],
+    "favorable": {
+      "humidity": "low",
+      "temperature_c": [
+        20,
+        30
+      ]
+    },
+    "lookalikes": [
+      {
+        "class_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "distinguishing": "TYLCV causes strong upward leaf cupping; ToMV causes mosaic mottling without that cupping."
+      },
+      {
+        "class_name": "Tomato___healthy",
+        "distinguishing": "Healthy leaves are evenly green without mosaic mottling or distortion."
+      }
+    ],
+    "management": {
+      "cultural": [
+        "Remove infected plants and avoid handling healthy plants after touching sick ones.",
+        "Disinfect tools and hands; do not smoke near plants."
+      ],
+      "biological": [
+        "No biological control is available for the virus itself."
+      ],
+      "chemical": [],
+      "prevention": [
+        "Use virus-free seed and resistant cultivars.",
+        "Control weeds and practice strict sanitation."
+      ],
+      "monitoring": [
+        "Inspect leaves for mottling, distortion and stunting."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "class_name": "Tomato___healthy",
+    "host": "Tomato",
+    "condition": "Healthy",
+    "pathogen": {
+      "type": "none",
+      "agent": "none"
+    },
+    "severity": "none",
+    "symptoms": [],
+    "favorable": {
+      "humidity": "moderate",
+      "temperature_c": [
+        20,
+        28
+      ]
+    },
+    "lookalikes": [],
+    "management": {
+      "cultural": [
+        "Stake plants, prune for airflow and water at the base."
+      ],
+      "biological": [],
+      "chemical": [],
+      "prevention": [
+        "Rotate crops and use clean seed or transplants."
+      ],
+      "monitoring": [
+        "Scout leaves, stems and fruit for early symptoms."
+      ]
+    },
+    "sources": [
+      {
+        "title": "PlantVillage - tomato diseases",
+        "url": "https://plantvillage.psu.edu/topics/tomato/infos"
+      },
+      {
+        "title": "Cornell Vegetable MD Online - disease factsheets",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/"
+      }
+    ]
+  }
+]

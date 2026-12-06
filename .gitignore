@@ -8,7 +8,7 @@ dist/
 .ipynb_checkpoints/
 .pytest_cache/
 
-data/
+/data/
 artifacts/stage1.pt
 artifacts/stage2.pt
 artifacts/best.pt

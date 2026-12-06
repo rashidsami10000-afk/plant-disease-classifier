@@ -1,0 +1,430 @@
+{
+  "angular_lesions": {
+    "label": "Angular lesions bounded by veins",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "angular spots",
+      "vein-bounded lesions"
+    ]
+  },
+  "bronzing": {
+    "label": "Bronze or silvery discoloration",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "bronzed leaves",
+      "silvery sheen"
+    ]
+  },
+  "brown_lesions": {
+    "label": "Brown lesions",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "brown spots",
+      "browning"
+    ]
+  },
+  "chlorosis": {
+    "label": "General yellowing",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "yellowing",
+      "chlorotic leaves"
+    ]
+  },
+  "concentric_rings": {
+    "label": "Concentric rings in lesions",
+    "parts": [
+      "leaf",
+      "fruit"
+    ],
+    "synonyms": [
+      "target rings",
+      "bullseye pattern"
+    ]
+  },
+  "dark_brown_streaks": {
+    "label": "Dark streaks or streaking",
+    "parts": [
+      "leaf",
+      "stem"
+    ],
+    "synonyms": [
+      "wood streaking",
+      "dark streaks"
+    ]
+  },
+  "defoliation": {
+    "label": "Premature leaf drop",
+    "parts": [
+      "leaf",
+      "whole plant"
+    ],
+    "synonyms": [
+      "leaf drop",
+      "dropping leaves"
+    ]
+  },
+  "dieback": {
+    "label": "Twig or branch dieback",
+    "parts": [
+      "whole plant"
+    ],
+    "synonyms": [
+      "dieback",
+      "dead branches"
+    ]
+  },
+  "fruit_rot": {
+    "label": "Fruit rot",
+    "parts": [
+      "fruit"
+    ],
+    "synonyms": [
+      "rotting fruit",
+      "fruit decay"
+    ]
+  },
+  "fruit_spots": {
+    "label": "Fruit spots or scab",
+    "parts": [
+      "fruit"
+    ],
+    "synonyms": [
+      "fruit blemishes",
+      "scabby fruit"
+    ]
+  },
+  "gray_green_lesions": {
+    "label": "Gray-green lesions",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "grey green lesions",
+      "dull green lesions"
+    ]
+  },
+  "gray_lesions": {
+    "label": "Gray or tan lesions",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "grey lesions",
+      "tan lesions"
+    ]
+  },
+  "interveinal_chlorosis": {
+    "label": "Yellowing between veins",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "interveinal yellowing",
+      "green veins with yellow tissue"
+    ]
+  },
+  "large_necrotic_lesions": {
+    "label": "Large spreading necrotic lesions",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "large dead patches",
+      "spreading blight"
+    ]
+  },
+  "leaf_curl": {
+    "label": "Leaf curling or distortion",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "distorted leaves",
+      "crinkled leaves"
+    ]
+  },
+  "leathery_fruit": {
+    "label": "Leathery or lopsided fruit",
+    "parts": [
+      "fruit"
+    ],
+    "synonyms": [
+      "deformed fruit",
+      "hard fruit"
+    ]
+  },
+  "marginal_scorch": {
+    "label": "Scorched leaf margins",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "burnt margins",
+      "scorched edges"
+    ]
+  },
+  "mosaic_pattern": {
+    "label": "Mosaic or mottled pattern",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "mottling",
+      "light and dark patches"
+    ]
+  },
+  "mummified_fruit": {
+    "label": "Mummified fruit",
+    "parts": [
+      "fruit"
+    ],
+    "synonyms": [
+      "dried fruit",
+      "shrivelled berries"
+    ]
+  },
+  "necrotic_spots": {
+    "label": "Small necrotic spots",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "dead spots",
+      "brown specks"
+    ]
+  },
+  "olive_green_sporulation": {
+    "label": "Olive-green sporulation",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "olive mold",
+      "green fuzzy growth"
+    ]
+  },
+  "orange_pustules": {
+    "label": "Orange pustules",
+    "parts": [
+      "leaf",
+      "fruit"
+    ],
+    "synonyms": [
+      "orange spots",
+      "rusty orange growth"
+    ]
+  },
+  "powdery_coating": {
+    "label": "White powdery coating",
+    "parts": [
+      "leaf",
+      "stem"
+    ],
+    "synonyms": [
+      "white powder",
+      "floury growth"
+    ]
+  },
+  "purple_lesions": {
+    "label": "Purple to brown lesions",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "purple spots",
+      "violet lesions"
+    ]
+  },
+  "root_rot": {
+    "label": "Root rot",
+    "parts": [
+      "root"
+    ],
+    "synonyms": [
+      "rotted roots",
+      "root decay"
+    ]
+  },
+  "rusty_pustules": {
+    "label": "Rusty brown pustules",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "rust pustules",
+      "cinnamon pustules"
+    ]
+  },
+  "shot_holes": {
+    "label": "Shot-hole leaf perforation",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "holes in leaves",
+      "perforations"
+    ]
+  },
+  "stem_canker": {
+    "label": "Stem or branch canker",
+    "parts": [
+      "stem"
+    ],
+    "synonyms": [
+      "canker",
+      "sunken stem wound"
+    ]
+  },
+  "stem_lesions": {
+    "label": "Stem lesions",
+    "parts": [
+      "stem"
+    ],
+    "synonyms": [
+      "stem spots",
+      "stem blemishes"
+    ]
+  },
+  "stippling": {
+    "label": "Fine stippling or speckling",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "pinprick spots",
+      "speckling"
+    ]
+  },
+  "stunting": {
+    "label": "Stunted growth",
+    "parts": [
+      "whole plant"
+    ],
+    "synonyms": [
+      "poor growth",
+      "short plants"
+    ]
+  },
+  "sunken_lesions": {
+    "label": "Sunken fruit lesions",
+    "parts": [
+      "fruit"
+    ],
+    "synonyms": [
+      "pitted fruit",
+      "sunken spots"
+    ]
+  },
+  "tan_lesions": {
+    "label": "Tan lesions",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "light brown lesions",
+      "beige lesions"
+    ]
+  },
+  "upward_leaf_roll": {
+    "label": "Upward rolling of leaf margins",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "cupped leaves",
+      "upward cupping"
+    ]
+  },
+  "vascular_wilt": {
+    "label": "Vascular discoloration or wilt",
+    "parts": [
+      "stem",
+      "whole plant"
+    ],
+    "synonyms": [
+      "vascular browning",
+      "wilt"
+    ]
+  },
+  "vein_clearing": {
+    "label": "Vein clearing",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "translucent veins",
+      "cleared veins"
+    ]
+  },
+  "velvety_spots": {
+    "label": "Velvety olive-green spots",
+    "parts": [
+      "leaf",
+      "fruit"
+    ],
+    "synonyms": [
+      "olive spots",
+      "velvety lesions"
+    ]
+  },
+  "water_soaked_lesions": {
+    "label": "Water-soaked lesions",
+    "parts": [
+      "leaf",
+      "fruit"
+    ],
+    "synonyms": [
+      "water soaked spots",
+      "greasy lesions"
+    ]
+  },
+  "webbing": {
+    "label": "Fine webbing",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "silk threads",
+      "mite webbing"
+    ]
+  },
+  "white_mold_underside": {
+    "label": "White mold on leaf underside",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "white sporulation",
+      "white downy growth"
+    ]
+  },
+  "wilting": {
+    "label": "Wilting",
+    "parts": [
+      "whole plant"
+    ],
+    "synonyms": [
+      "drooping",
+      "collapse"
+    ]
+  },
+  "yellow_halo": {
+    "label": "Yellow halo around lesions",
+    "parts": [
+      "leaf"
+    ],
+    "synonyms": [
+      "chlorotic halo",
+      "yellow ring"
+    ]
+  }
+}
